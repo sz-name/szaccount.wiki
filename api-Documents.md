@@ -1,6 +1,6 @@
 # 1. verification code  
    + 1.0  type: GET 
-   + 1.1  url : https://server.a.sz01.wang/api_code  
+   + 1.1  url : https://api.sz01.wang/api_code  
    + 1.2  params  : `code=`code`&appid=`content`&app_secret=`content  
    - 1.2.1  content : api in [m.sz01.wang](https://m.sz01.wang)  
    - 1.2.2  code    : Web Redirection `redirect_uri`. `redirect_uri` seeting in  [m.sz01.wang](https://m.sz01.wang)   
@@ -9,7 +9,7 @@
        
 # 2. verification access_token
    + 2.0   type:GET
-   + 2.1   url :https://server.a.sz01.wang/access_token
+   + 2.1   url :https://api.sz01.wang/access_token
    + 2.2   params: `access_token=`access_token`&appid=`content`&app_secret=`content  
    * 2.2.1  content: api in [m.sz01.wang](https://m.sz01.wang)  
    * 2.2.2  code: Web Redirection `redirect_uri`. `redirect_uri` seeting in  [m.sz01.wang](https://m.sz01.wang)  
@@ -18,7 +18,7 @@
    + 2.5  response fail 2: `{"status":"fail", "reason":"verification IP failed"}`
 # 3. delete access_token
    + 3.0   type:GET
-   + 3.1   url :https://server.a.sz01.wang/delete_access_token
+   + 3.1   url :https://api.sz01.wang/delete_access_token
    + 3.2   params: `access_token=`access_token`&appid=`content`&app_secret=`content  
    * 3.2.1  content: api in [m.sz01.wang](https://m.sz01.wang)  
    * 3.2.2  code: Web Redirection `redirect_uri`. `redirect_uri` seeting in  [m.sz01.wang](https://m.sz01.wang) 
