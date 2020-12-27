@@ -10,7 +10,7 @@
 # 2. verification access_token
    + 2.0   type:GET
    + 2.1   url :https://api.sz01.wang/access_token
-   + 2.2   params: `access_token=`access_token`&appid=`content`&app_secret=`content  
+   + 2.2   params: `code=`access_token`&appid=`content`&app_secret=`content  
    * 2.2.1  content: api in [m.sz01.wang](https://m.sz01.wang)  
    * 2.2.2  code: Web Redirection `redirect_uri`. `redirect_uri` seeting in  [m.sz01.wang](https://m.sz01.wang)  
    + 2.3  response success: `{"status":"success"}`
@@ -19,7 +19,7 @@
 # 3. delete access_token
    + 3.0   type:GET
    + 3.1   url :https://api.sz01.wang/delete_access_token
-   + 3.2   params: `access_token=`access_token`&appid=`content`&app_secret=`content  
+   + 3.2   params: `code=`access_token`&appid=`content`&app_secret=`content  
    * 3.2.1  content: api in [m.sz01.wang](https://m.sz01.wang)  
    * 3.2.2  code: Web Redirection `redirect_uri`. `redirect_uri` seeting in  [m.sz01.wang](https://m.sz01.wang) 
    + 3.3  response success:`{"status":"success"}`
