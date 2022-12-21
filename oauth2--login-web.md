@@ -1,7 +1,7 @@
 
 + 请求地址：`https://a.sz01.wang/`
 + 请求类型：GET
-+ 请求参数：appid=`appid`&referrer=`https://domain.com/`&state=`state`
++ 请求参数：appid=`appid`&referrer=`https://domain.com`&state=`state`
 + appid in [ https://m.sz01.wang]( https://m.sz01.wang) 这里申请 ，必填
 + referrer Two kind of way.  document.referrer，
 > *  2.1:document.referrer(auto) 在浏览器会自动获取（可填）
